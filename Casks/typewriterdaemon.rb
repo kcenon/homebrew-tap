@@ -1,6 +1,6 @@
 cask "typewriterdaemon" do
-  version "0.3.0"
-  sha256 "43f7a6638cc98598c2688a6ef41b99265fb6af32e97bc60b2e6d8fa4a4076c27"
+  version "0.4.0"
+  sha256 "61937e200eb650c7894573842c951bf9fa570e02795cf4f6e4b46ce5d062a7bb"
 
   url "https://github.com/kcenon/typewriterd/releases/download/v#{version}/TypewriterDaemon-#{version}-macos-universal.dmg"
   name "TypewriterDaemon"
